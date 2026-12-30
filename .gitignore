@@ -1,0 +1,5 @@
+NOTES.md
+.venv
+__pycache__/
+.mypy_cache/
+A_maze_ing.pdf
